@@ -1,0 +1,39 @@
+# Local template assets.
+templates/*
+!templates/README.md
+
+# Generated presentations, previews, and run artifacts.
+output/*
+!output/.gitkeep
+
+# PowerPoint/template binaries should stay local unless intentionally reviewed.
+*.pptx
+*.pptm
+*.potx
+*.potm
+*.ppsx
+
+# Python caches and build outputs.
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.basedpyright/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local agent and code intelligence state.
+.agents/
+.codegraph/
+.codex/
+
+# OS/editor noise.
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
